@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/9feda747-000d-420f-bb90-0cb47953cb20
+
 # EdgeVision: ResNet-18 Classification & 2D Keypoint Regression in PyTorch
 
 A standalone PyTorch and OpenCV computer vision pipeline implementing **Transfer Learning with ResNet-18** for **Multi-Class Image Classification** and **2D Feature/Keypoint Localization Regression**, supporting both live webcam streams and headless inference.
